@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BK CONSULTING OÜ — Äri-, investeerimis- ja IT-nõustamine</title>
+  <style>
+    :root{
+      --bg:#0f0526;
+      --violet-1:#3b0f66;
+      --violet-2:#6f2aa9;
+      --accent:#b98cff;
+      --muted:#cfc7e6;
+      --card:#140926;
+      --glass:rgba(255,255,255,0.04);
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#12021a);color:#eee;line-height:1.5}
+    a{color:var(--accent);text-decoration:none}
+    header{
+      background:
+        linear-gradient(135deg, rgba(107,41,169,0.9), rgba(59,15,102,0.85)),
+        url('https://images.pexels.com/photos/18337643/pexels-photo-18337643.jpeg') center/cover no-repeat;
+      padding:72px 20px;
+      box-shadow:inset 0 0 120px rgba(0,0,0,0.5);
+      position:relative;
+    }
+    nav{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:8px 0;}
+    .logo{font-weight:700;font-size:20px;letter-spacing:0.6px}
+    .navlinks{display:flex;gap:18px;align-items:center}
+    .navlinks a{font-size:14px;color:var(--muted)}
+    .container{max-width:1100px;margin:0 auto;padding:36px 20px}
+    .hero{
+      display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+    }
+    .hero .intro{max-width:640px}
+    .kicker{display:inline-block;background:rgba(255,255,255,0.06);padding:6px 10px;border-radius:999px;color:var(--accent);font-weight:600;margin-bottom:12px}
+    h1{font-size:40px;margin:0 0 12px;color:#fff}
+    p.lead{color:var(--muted);margin:0 0 20px}
+    .cta{background:linear-gradient(90deg,var(--violet-2),var(--accent));padding:12px 18px;border-radius:10px;color:#0b0212;font-weight:700;box-shadow:0 8px 30px rgba(111,42,169,0.25)}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
+    .card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .muted{color:var(--muted);font-size:14px}
+    section{padding:56px 0;border-top:1px solid rgba(255,255,255,0.02)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .feature{background:var(--glass);padding:16px;border-radius:10px}
+    .process{display:flex;flex-direction:column;gap:12px}
+    .step{display:flex;gap:12px;align-items:flex-start;padding:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:8px}
+    .step .num{min-width:36px;height:36px;border-radius:8px;background:linear-gradient(180deg,var(--violet-2),var(--violet-1));display:flex;align-items:center;justify-content:center;font-weight:700;}
+    .two-col{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start}
+    form{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    label{display:block;font-size:13px;margin-bottom:6px;color:var(--muted)}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:#fff;outline:none}
+    .small{font-size:13px;color:var(--muted)}
+    .footer{padding:28px 0;color:var(--muted);border-top:1px solid rgba(255,255,255,0.02)}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:12px}
+    img.responsive{width:100%;height:200px;object-fit:cover;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+    @media (max-width:1100px){.features{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}
+    @media (max-width:900px){.two-col{grid-template-columns:1fr}}
+    .success{background:linear-gradient(90deg,#2a5b3a,#1b6f4a);padding:10px;border-radius:8px;color:#e6fff0}
+    .error{background:linear-gradient(90deg,#6f2a2a,#8c3a3a);padding:10px;border-radius:8px;color:#fff1f1}
+    .faq dt{font-weight:700;margin-top:12px}
+    .values{display:flex;flex-direction:column;gap:10px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">BK CONSULTING OÜ</div>
+        <div class="navlinks">
+          <a href="#services">Teenused</a>
+          <a href="#process">Protsess</a>
+          <a href="#about">Meist</a>
+          <a href="#faq">KKK</a>
+          <a href="#contact" class="cta">Tellige konsultatsioon</a>
+        </div>
+      </nav>
+
+      <div class="hero" id="top">
+        <div class="intro">
+          <span class="kicker">Täisteenused ärile ja IT-le</span>
+          <h1>Eksperdid äri-, investeerimis- ja tehnilises nõustamises</h1>
+          <p class="lead">BK CONSULTING OÜ aitab organisatsioonidel teha kaalutletud finantsotsuseid, tugevdada tehnilist ja IT-infrastruktuuri ning suurendada ärilist efektiivsust. Meie lahendused on praktilised, turu- ja riskiteadlikud.</p>
+          <div style="display:flex;gap:12px;margin-top:14px;flex-wrap:wrap">
+            <a href="#contact" class="cta">Broneeri konsultatsioon</a>
+            <a href="#services" style="padding:12px 16px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">Vaata teenuseid</a>
+          </div>
+
+          <div class="cards" style="margin-top:20px">
+            <div class="card">
+              <div style="font-weight:700">Äritugi</div>
+              <div class="muted" style="margin-top:8px">Operatiivne ja strateegiline tugi ettevõtte kasvule: protsesside optimeerimine ja finantsplaneerimine.</div>
+            </div>
+            <div class="card">
+              <div style="font-weight:700">Investeerimisnõustamine</div>
+              <div class="muted" style="margin-top:8px">Investeerimisstrateegiad, riskihindamine ja portfelli optimeerimine.</div>
+            </div>
+            <div class="card">
+              <div style="font-weight:700">IT- ja tehniline nõustamine</div>
+              <div class="muted" style="margin-top:8px">Süsteemiarhitektuur, integratsioonid ja tehniliste lahenduste elluviimine.</div>
+            </div>
+            <div class="card">
+              <div style="font-weight:700">Finantsnõustamine</div>
+              <div class="muted" style="margin-top:8px">Rahavoogude planeerimine, eelarvestamine ja finantsprognoosid.</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="min-width:320px;max-width:420px">
+          <div style="background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px">
+            <div style="font-weight:700;margin-bottom:6px">Kiirkonsultatsiooni tellimine</div>
+            <div class="small">Täida vorm — vastame tööpäeviti 24 tunni jooksul</div>
+            <form id="leadForm" onsubmit="return handleSubmit(event)" novalidate style="margin-top:12px">
+              <label for="name">Nimi</label>
+              <input id="name" name="name" required minlength="2" />
+              <label for="email">E-post</label>
+              <input id="email" name="email" type="email" required />
+              <label for="message">Sõnum</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+              <div style="margin-top:10px;display:flex;gap:8px;align-items:center">
+                <button class="cta" type="submit">Saada</button>
+                <div id="formStatus" style="flex:1"></div>
+              </div>
+            </form>
+          </div>
+
+          <div style="margin-top:12px;background:var(--card);padding:12px;border-radius:10px">
+            <div style="font-weight:700">Kontor</div>
+            <div class="small" style="margin-top:6px">Tornimäe tn 5, Tallinn, Harjumaa, 10145 Estonia</div>
+            <div class="small" style="margin-top:6px">E-post: <a href="mailto:ceo@bkconsultingou.org">ceo@bkconsultingou.org</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- SERVICES -->
+    <section id="services" aria-labelledby="servicesTitle">
+      <h2 id="servicesTitle">Meie teenused</h2>
+      <p class="muted">Pakkuge laia valikut ärilahendusi, mis on kohandatud nii alustavatele kui kasvavatele ettevõtetele.</p>
+
+      <div class="features" style="margin-top:16px;justify-items:center;text-align:center">
+        <div class="feature">
+          <strong>Äritugi</strong>
+          <div class="muted" style="margin-top:8px">Ettevõtte strateegia, protsesside optimeerimine ja operatiivne tugi.</div>
+        </div>
+        <div class="feature">
+          <strong>Investeerimisnõustamine</strong>
+          <div class="muted" style="margin-top:8px">Portfelli kujundus, riskihindamine ja investeerimisvõimaluste analüüs.</div>
+        </div>
+        <div class="feature">
+          <strong>Finantsnõustamine</strong>
+          <div class="muted" style="margin-top:8px">Rahavoogude modelleerimine, eelarvestamine ja finantsprognoosid.</div>
+        </div>
+
+        <div class="feature">
+          <strong>IT- ja tehniline nõustamine</strong>
+          <div class="muted" style="margin-top:8px">Süsteemiarhitektuur, integratsioonid ja tehnilised auditid.</div>
+        </div>
+        <div class="feature">
+          <strong>IT-tugi ja küberhooldus</strong>
+          <div class="muted" style="margin-top:8px">Jooksev IT-tugi, taastamine ja turbeauditid.</div>
+        </div>
+        <div class="feature">
+          <strong>Projekti- ja riskijuhtimine</strong>
+          <div class="muted" style="margin-top:8px">Projektide planeerimine, riskide maandamine ja KPI-de seadmine.</div>
+        </div>
+      </div>
+
+      <!-- gallery with 3 images; replaced middle image -->
+      <div class="gallery" aria-hidden="false" style="margin-top:14px">
+        <img class="responsive" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=5a9d7f0b2c3e4d6f7a8b9c0d1e2f3a4b" alt="Koosolek ja ärinõustamine">
+        <img class="responsive" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1f2e3d4c5b6a79807a9b8c7d6e5f4a3b" alt="Finantsanalüüs ja investeerimine (alternatiiv)">
+        <img class="responsive" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6e5b4c3a2b1a0f9e8d7c6b5a4a3b2c1d" alt="IT ja tehniline tugi">
+      </div>
+    </section>
+
+    <!-- ADVANTAGES -->
+    <section id="advantages">
+      <h2>Meie eelised</h2>
+      <div class="two-col" style="margin-top:14px">
+        <div>
+          <div class="values">
+            <div class="feature"><strong>Kogemus</strong><div class="muted" style="margin-top:6px">Mitmeaastane kogemus äristrateegias, investeerimises ja IT-projektides.</div></div>
+            <div class="feature"><strong>Tulemusele orienteeritud</strong><div class="muted" style="margin-top:6px">Selged KPI-d ja mõõdetavad eesmärgid iga koostöö etapil.</div></div>
+            <div class="feature"><strong>Põhjalik riskihindamine</strong><div class="muted" style="margin-top:6px">Riskide modelleerimine ja maandamisstrateegiad igale lahendusele.</div></div>
+            <div class="feature"><strong>Paindlik koostöö</strong><div class="muted" style="margin-top:6px">Teenused nii projektipõhiselt kui ka pikaajalise partnerlusena.</div></div>
+          </div>
+        </div>
+
+        <div>
+          <div style="background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:14px;border-radius:10px">
+            <strong>Kiire mõju</strong>
+            <div class="muted" style="margin-top:8px">Kiired auditid ja praktilised soovitused, mis annavad tulemusi 30–90 päeva jooksul olenevalt mahust.</div>
+            <div style="margin-top:12px"><a href="#contact" class="cta">Alustame koostööd</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process">
+      <h2>Kuidas me töötame</h2>
+      <p class="muted">Selged etapid alates esmakohtumisest kuni rakenduse toe ja järelhindamiseni.</p>
+
+      <div class="process" style="margin-top:12px">
+        <div class="step"><div class="num">1</div><div><strong>Esmakonsultatsioon</strong><div class="muted">Mõistame teie äri ja prioriteete, kogume põhiteabe.</div></div></div>
+        <div class="step"><div class="num">2</div><div><strong>Analüüs ja ettepanek</strong><div class="muted">Täpne olukorra analüüs ja tegevuskava koos hinnanguga kuludele ja tulemustele.</div></div></div>
+        <div class="step"><div class="num">3</div><div><strong>Elluviimine</strong><div class="muted">Projektijuhtimine, tehniline seadistus ja soovituste rakendamine.</div></div></div>
+        <div class="step"><div class="num">4</div><div><strong>Järelhindamine ja tugi</strong><div class="muted">Tulemuste mõõtmine, pidev tugi ja parenduste ettepanekud.</div></div></div>
+      </div>
+    </section>
+
+    <!-- MISSION & VALUES -->
+    <section id="about">
+      <h2>Meist</h2>
+      <p class="muted">BK CONSULTING OÜ on sõltumatu konsultatsioonifirma, mis ühendab finantsteadmised, äristrateegia ja tehnilise kompetentsi, et toetada ettevõtete jätkusuutlikku kasvu.</p>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px">
+        <div class="card">
+          <strong>Meie missioon</strong>
+          <div class="muted" style="margin-top:8px">Aidata ettevõtetel saavutada finantsilist ja operatiivset tugevust läbi läbimõeldud strateegiate ja usaldusväärse tehnilise toe.</div>
+        </div>
+        <div class="card">
+          <strong>Meie väärtused</strong>
+          <div class="muted" style="margin-top:8px">Professionaalsus, vastutus, konfidentsiaalsus ja kliendikesksus on meie igapäevatöö alus.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <h2>KKK</h2>
+      <dl class="faq" style="margin-top:12px">
+        <dt>Kuidas tellida konsultatsiooni?</dt>
+        <dd class="muted">Täida kontaktivorm või saada e-kiri aadressile ceo@bkconsultingou.org — vastame 1 tööpäeva jooksul.</dd>
+
+        <dt>Kas pakute püsilepinguid?</dt>
+        <dd class="muted">Jah — pakume nii projektipõhist kui ka pikaajalist koostööd, vastavalt kliendi vajadustele.</dd>
+
+        <dt>Kas teete IT-auditeid?</dt>
+        <dd class="muted">Jah — teostame turbe- ja süsteemiauditeid ning pakume parandusmeetmeid.</dd>
+      </dl>
+    </section>
+
+    <!-- CTA Section -->
+    <section aria-labelledby="ctaTitle" style="text-align:center">
+      <h2 id="ctaTitle">Valmis järgmise sammuga edasi liikuma?</h2>
+      <p class="muted">Broneeri algvestlus või saada meile päring — aitame prioriseerida tegevused ja koostada elluviimisplaani.</p>
+      <a href="#contact" class="cta" style="margin-top:12px;display:inline-block">Tellige tasuta algvestlus</a>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Kontakt</h2>
+      <div class="two-col" style="margin-top:14px">
+        <div>
+          <p class="muted">Kirjuta meile või kasuta allolevat vormi. Me ei jaga teie andmeid kolmandatele osapooltele.</p>
+
+          <div style="margin-top:12px;background:var(--card);padding:14px;border-radius:10px">
+            <strong>Aadress</strong>
+            <div class="muted" style="margin-top:6px">Tornimäe tn 5, Tallinn, Harjumaa, 10145 Estonia</div>
+            <div style="margin-top:10px"><strong>E-post:</strong> <a href="mailto:ceo@bkconsultingou.org">ceo@bkconsultingou.org</a></div>
+          </div>
+
+          <div style="margin-top:12px">
+            <strong>Galerii</strong>
+            <div class="gallery" style="margin-top:8px">
+              <img class="responsive" src="https://images.pexels.com/photos/28715052/pexels-photo-28715052.jpeg" alt="Kontor ja konsultatsioon (alternatiiv)">
+              <img class="responsive" src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=2d3c4b5a6f7e8d9c0b1a2c3d4e5f6a7b" alt="Finantsanalüüs">
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <form id="contactForm" onsubmit="return handleContact(event)" novalidate>
+            <label for="c_name">Nimi</label>
+            <input id="c_name" name="c_name" required minlength="2" />
+            <label for="c_email">E-post</label>
+            <input id="c_email" name="c_email" type="email" required />
+            <label for="c_msg">Sõnum</label>
+            <textarea id="c_msg" name="c_msg" rows="6" required></textarea>
+            <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+              <button class="cta" type="submit">Saada sõnum</button>
+              <div id="contactStatus" style="flex:1"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <div>© <strong>BK CONSULTING OÜ</strong> — Kõik õigused kaitstud</div>
+      <div class="muted">Tornimäe tn 5, Tallinn • <a href="mailto:ceo@bkconsultingou.org">ceo@bkconsultingou.org</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple client-side validation + fake submit (no external requests)
+    function setStatus(el, msg, type){
+      el.innerHTML = msg ? '<div class="'+(type==='ok'?'success':'error')+'">'+msg+'</div>' : '';
+    }
+
+    function validateEmail(email){
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name'), email=document.getElementById('email'), msg=document.getElementById('message'), status=document.getElementById('formStatus');
+      if(!name.value.trim() || name.value.trim().length<2){ setStatus(status,'Palun sisesta korrektne nimi','err'); return false;}
+      if(!validateEmail(email.value)){ setStatus(status,'Palun sisesta korrektne e-posti aadress','err'); return false;}
+      if(!msg.value.trim()){ setStatus(status,'Palun kirjuta sõnum','err'); return false;}
+      setStatus(status,'Sõnum on vastu võetud. Vastame esimesel võimalusel.','ok');
+      e.target.reset();
+      return false;
+    }
+
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('c_name'), email=document.getElementById('c_email'), msg=document.getElementById('c_msg'), status=document.getElementById('contactStatus');
+      if(!name.value.trim() || name.value.trim().length<2){ setStatus(status,'Palun sisesta korrektne nimi','err'); return false;}
+      if(!validateEmail(email.value)){ setStatus(status,'Palun sisesta korrektne e-posti aadress','err'); return false;}
+      if(!msg.value.trim()){ setStatus(status,'Palun kirjuta sõnum','err'); return false;}
+      setStatus(status,'Sõnum on saadetud. Aitäh!','ok');
+      e.target.reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
